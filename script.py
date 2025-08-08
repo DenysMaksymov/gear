@@ -2,7 +2,6 @@ import FreeCAD as App
 import FreeCADGui as Gui
 import Part
 import Draft
-import math
 import numpy as np
 
 # -------------------------------
@@ -15,6 +14,7 @@ D = 90       # зовнішній діаметр редуктора
 u = 1        # кількість хвиль (не змінювати)
 RESOLUTION = 600  # точок для профілю
 THICKNESS = 10    # товщина витягування (мм)
+WALL_THICKNESS = 6  # товщина зовнішньої стінки (мм)
 # -------------------------------
 
 # Обчислення
@@ -34,22 +34,30 @@ Xi = np.arctan2(e*zg*np.sin(zg*theta), S)
 x = l*np.sin(theta) + rsh * np.sin(theta + Xi)
 y = l*np.cos(theta) + rsh * np.cos(theta + Xi)
 
-# Перетворення точок у формат FreeCAD
-points = [App.Vector(float(px), float(py), 0) for px, py in zip(x, y)]
+# Вершини внутрішнього профілю (хвилі)
+inner_points = [App.Vector(float(px), float(py), 0) for px, py in zip(x, y)]
 
-# Створення документа
-doc = App.newDocument("WaveReducer")
+# Створюємо замкнену ламану внутрішнього контуру
+doc = App.newDocument("WaveReducerWithWall")
 
-# Створення замкненої ламаної
-wire = Draft.makeWire(points, closed=True)
+inner_wire = Draft.makeWire(inner_points, closed=True)
 doc.recompute()
 
-# Перетворення в Face
-shape = wire.Shape
-face = Part.Face(shape)
+# Створюємо зовнішній контур — коло радіусом на товщину більше за максимальний радіус профілю
+max_radius = max(np.sqrt(x**2 + y**2))
+outer_radius = max_radius + WALL_THICKNESS
 
-# Створення 3D (Pad)
+circle_edge = Part.makeCircle(outer_radius, App.Vector(0,0,0))
+outer_wire = Part.Wire(circle_edge)
+
+# Створюємо Face з отвором — зовнішній контур мінус внутрішній
+inner_shape = inner_wire.Shape
+face = Part.Face(outer_wire, inner_shape)
+
+# Екструдуємо (витягуємо) у 3D
 solid = face.extrude(App.Vector(0, 0, THICKNESS))
+
+# Додаємо у документ
 part_obj = doc.addObject("Part::Feature", "WaveReducer")
 part_obj.Shape = solid
 
