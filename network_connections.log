@@ -1,0 +1,1195 @@
+
+=== Snapshot at 2025-08-07 18:45:21 ===
+
+=== Snapshot at 2025-08-07 18:45:58 ===
+PID: 15469 | Local: 192.168.3.40:62444 | Remote: 104.208.16.95:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62448 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62453 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62454 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15101 | Local: 0.0.0.0:59737 | Remote:  | Status: NONE
+PID: 15098 | Local: 0.0.0.0:60105 | Remote:  | Status: NONE
+PID: 15094 | Local: :::56894 | Remote:  | Status: NONE
+PID: 15053 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 14362 | Local: 0.0.0.0:7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: 192.168.3.40:60796 | Remote: 208.115.231.110:443 | Status: ESTABLISHED
+PID: 14362 | Local: 192.168.3.40:60803 | Remote: 162.19.234.38:443 | Status: ESTABLISHED
+PID: 14362 | Local: 0.0.0.0:60803 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::60803 | Remote:  | Status: LISTEN
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55771 | Remote: 142.250.147.188:5228 | Status: ESTABLISHED
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55038 | Remote: 45.91.130.28:9008 | Status: ESTABLISHED
+PID: 4346 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4329 | Local: :::3722 | Remote:  | Status: NONE
+PID: 4329 | Local: fe80:d::42a:5d65:62fe:cfad:60474 | Remote: fe80:d::14ae:69f0:6d79:4c38:49152 | Status: ESTABLISHED
+PID: 1238 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1076 | Local: 127.0.0.1:33060 | Remote:  | Status: LISTEN
+PID: 1076 | Local: 127.0.0.1:3306 | Remote:  | Status: LISTEN
+PID: 897 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 601 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: :::52563 | Remote:  | Status: NONE
+PID: 645 | Local: 0.0.0.0:7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: :::49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:49152 | Remote: fe80:d::14ae:69f0:6d79:4c38:50143 | Status: ESTABLISHED
+PID: 584 | Local: :::3722 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:58088 | Remote: fe80:d::182f:2eee:8bf9:f82b:49153 | Status: ESTABLISHED
+PID: 560 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 476 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 356 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 456 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 456 | Local: :::5353 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: :::0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 318 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 350 | Local: 192.168.3.40:60372 | Remote: 17.57.146.24:5223 | Status: ESTABLISHED
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+
+=== Snapshot at 2025-08-07 18:46:03 ===
+PID: 15469 | Local: 192.168.3.40:62444 | Remote: 104.208.16.95:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62448 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62453 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62454 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15101 | Local: 0.0.0.0:59737 | Remote:  | Status: NONE
+PID: 15098 | Local: 0.0.0.0:60105 | Remote:  | Status: NONE
+PID: 15094 | Local: :::56894 | Remote:  | Status: NONE
+PID: 15053 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 14362 | Local: 0.0.0.0:7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: 192.168.3.40:60796 | Remote: 208.115.231.110:443 | Status: ESTABLISHED
+PID: 14362 | Local: 192.168.3.40:60803 | Remote: 162.19.234.38:443 | Status: ESTABLISHED
+PID: 14362 | Local: 0.0.0.0:60803 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::60803 | Remote:  | Status: LISTEN
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55771 | Remote: 142.250.147.188:5228 | Status: ESTABLISHED
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55038 | Remote: 45.91.130.28:9008 | Status: ESTABLISHED
+PID: 4346 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4329 | Local: :::3722 | Remote:  | Status: NONE
+PID: 4329 | Local: fe80:d::42a:5d65:62fe:cfad:60474 | Remote: fe80:d::14ae:69f0:6d79:4c38:49152 | Status: ESTABLISHED
+PID: 1238 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1076 | Local: 127.0.0.1:33060 | Remote:  | Status: LISTEN
+PID: 1076 | Local: 127.0.0.1:3306 | Remote:  | Status: LISTEN
+PID: 897 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 601 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: :::52563 | Remote:  | Status: NONE
+PID: 645 | Local: 0.0.0.0:7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: :::49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:49152 | Remote: fe80:d::14ae:69f0:6d79:4c38:50143 | Status: ESTABLISHED
+PID: 584 | Local: :::3722 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:58088 | Remote: fe80:d::182f:2eee:8bf9:f82b:49153 | Status: ESTABLISHED
+PID: 560 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 476 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 356 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 456 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 456 | Local: :::5353 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: :::0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 318 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 350 | Local: 192.168.3.40:60372 | Remote: 17.57.146.24:5223 | Status: ESTABLISHED
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+
+=== Snapshot at 2025-08-07 18:46:08 ===
+PID: 15469 | Local: 192.168.3.40:62444 | Remote: 104.208.16.95:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62448 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62453 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62454 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15101 | Local: 0.0.0.0:59737 | Remote:  | Status: NONE
+PID: 15098 | Local: 0.0.0.0:60105 | Remote:  | Status: NONE
+PID: 15094 | Local: :::56894 | Remote:  | Status: NONE
+PID: 15053 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 14362 | Local: 0.0.0.0:7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: 192.168.3.40:60796 | Remote: 208.115.231.110:443 | Status: ESTABLISHED
+PID: 14362 | Local: 192.168.3.40:60803 | Remote: 162.19.234.38:443 | Status: ESTABLISHED
+PID: 14362 | Local: 0.0.0.0:60803 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::60803 | Remote:  | Status: LISTEN
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:62511 | Remote: 104.18.32.47:443 | Status: ESTABLISHED
+PID: 4354 | Local: 192.168.3.40:55771 | Remote: 142.250.147.188:5228 | Status: ESTABLISHED
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55038 | Remote: 45.91.130.28:9008 | Status: ESTABLISHED
+PID: 4346 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4329 | Local: :::3722 | Remote:  | Status: NONE
+PID: 4329 | Local: fe80:d::42a:5d65:62fe:cfad:60474 | Remote: fe80:d::14ae:69f0:6d79:4c38:49152 | Status: ESTABLISHED
+PID: 1238 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1076 | Local: 127.0.0.1:33060 | Remote:  | Status: LISTEN
+PID: 1076 | Local: 127.0.0.1:3306 | Remote:  | Status: LISTEN
+PID: 897 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 601 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: :::52563 | Remote:  | Status: NONE
+PID: 645 | Local: 0.0.0.0:7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: :::49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:49152 | Remote: fe80:d::14ae:69f0:6d79:4c38:50143 | Status: ESTABLISHED
+PID: 584 | Local: :::3722 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:58088 | Remote: fe80:d::182f:2eee:8bf9:f82b:49153 | Status: ESTABLISHED
+PID: 560 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 476 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 356 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 456 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 456 | Local: :::5353 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: :::0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 318 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 350 | Local: 192.168.3.40:60372 | Remote: 17.57.146.24:5223 | Status: ESTABLISHED
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+
+=== Snapshot at 2025-08-07 18:46:13 ===
+PID: 15469 | Local: 192.168.3.40:62444 | Remote: 104.208.16.95:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62448 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62453 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62454 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15101 | Local: 0.0.0.0:59737 | Remote:  | Status: NONE
+PID: 15098 | Local: 0.0.0.0:60105 | Remote:  | Status: NONE
+PID: 15094 | Local: :::56894 | Remote:  | Status: NONE
+PID: 15053 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 14362 | Local: 0.0.0.0:7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: 192.168.3.40:60796 | Remote: 208.115.231.110:443 | Status: ESTABLISHED
+PID: 14362 | Local: 192.168.3.40:60803 | Remote: 162.19.234.38:443 | Status: ESTABLISHED
+PID: 14362 | Local: 0.0.0.0:60803 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::60803 | Remote:  | Status: LISTEN
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:62512 | Remote: 3.233.158.26:443 | Status: ESTABLISHED
+PID: 4354 | Local: 192.168.3.40:55771 | Remote: 142.250.147.188:5228 | Status: ESTABLISHED
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55038 | Remote: 45.91.130.28:9008 | Status: ESTABLISHED
+PID: 4346 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4329 | Local: :::3722 | Remote:  | Status: NONE
+PID: 4329 | Local: fe80:d::42a:5d65:62fe:cfad:60474 | Remote: fe80:d::14ae:69f0:6d79:4c38:49152 | Status: ESTABLISHED
+PID: 1238 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1076 | Local: 127.0.0.1:33060 | Remote:  | Status: LISTEN
+PID: 1076 | Local: 127.0.0.1:3306 | Remote:  | Status: LISTEN
+PID: 897 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 601 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: :::52563 | Remote:  | Status: NONE
+PID: 645 | Local: 0.0.0.0:7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: :::49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:49152 | Remote: fe80:d::14ae:69f0:6d79:4c38:50143 | Status: ESTABLISHED
+PID: 584 | Local: :::3722 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:58088 | Remote: fe80:d::182f:2eee:8bf9:f82b:49153 | Status: ESTABLISHED
+PID: 560 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 476 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 356 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 456 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 456 | Local: :::5353 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: :::0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 318 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 350 | Local: 192.168.3.40:60372 | Remote: 17.57.146.24:5223 | Status: ESTABLISHED
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+
+=== Snapshot at 2025-08-07 18:46:18 ===
+PID: 15948 | Local: 192.168.3.40:62513 | Remote: 91.200.2.15:22 | Status: SYN_SENT
+PID: 15469 | Local: 192.168.3.40:62444 | Remote: 104.208.16.95:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62448 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62453 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62454 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15101 | Local: 0.0.0.0:59737 | Remote:  | Status: NONE
+PID: 15098 | Local: 0.0.0.0:60105 | Remote:  | Status: NONE
+PID: 15094 | Local: :::56894 | Remote:  | Status: NONE
+PID: 15053 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 14362 | Local: 0.0.0.0:7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: 192.168.3.40:60796 | Remote: 208.115.231.110:443 | Status: ESTABLISHED
+PID: 14362 | Local: 192.168.3.40:60803 | Remote: 162.19.234.38:443 | Status: ESTABLISHED
+PID: 14362 | Local: 0.0.0.0:60803 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::60803 | Remote:  | Status: LISTEN
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55771 | Remote: 142.250.147.188:5228 | Status: ESTABLISHED
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55038 | Remote: 45.91.130.28:9008 | Status: ESTABLISHED
+PID: 4346 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4329 | Local: :::3722 | Remote:  | Status: NONE
+PID: 4329 | Local: fe80:d::42a:5d65:62fe:cfad:60474 | Remote: fe80:d::14ae:69f0:6d79:4c38:49152 | Status: ESTABLISHED
+PID: 1238 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1076 | Local: 127.0.0.1:33060 | Remote:  | Status: LISTEN
+PID: 1076 | Local: 127.0.0.1:3306 | Remote:  | Status: LISTEN
+PID: 897 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 601 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: :::52563 | Remote:  | Status: NONE
+PID: 645 | Local: 0.0.0.0:7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: :::49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:49152 | Remote: fe80:d::14ae:69f0:6d79:4c38:50143 | Status: ESTABLISHED
+PID: 584 | Local: :::3722 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:58088 | Remote: fe80:d::182f:2eee:8bf9:f82b:49153 | Status: ESTABLISHED
+PID: 560 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 476 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 356 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 456 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 456 | Local: :::5353 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: :::0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 318 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 350 | Local: 192.168.3.40:60372 | Remote: 17.57.146.24:5223 | Status: ESTABLISHED
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+
+=== Snapshot at 2025-08-07 18:46:23 ===
+PID: 15948 | Local: 192.168.3.40:62513 | Remote: 91.200.2.15:22 | Status: SYN_SENT
+PID: 15469 | Local: 192.168.3.40:62444 | Remote: 104.208.16.95:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62448 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62453 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62454 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15101 | Local: 0.0.0.0:59737 | Remote:  | Status: NONE
+PID: 15098 | Local: 0.0.0.0:60105 | Remote:  | Status: NONE
+PID: 15094 | Local: :::56894 | Remote:  | Status: NONE
+PID: 15053 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 14362 | Local: 0.0.0.0:7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: 192.168.3.40:60796 | Remote: 208.115.231.110:443 | Status: ESTABLISHED
+PID: 14362 | Local: 192.168.3.40:60803 | Remote: 162.19.234.38:443 | Status: ESTABLISHED
+PID: 14362 | Local: 0.0.0.0:60803 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::60803 | Remote:  | Status: LISTEN
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55771 | Remote: 142.250.147.188:5228 | Status: ESTABLISHED
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55038 | Remote: 45.91.130.28:9008 | Status: ESTABLISHED
+PID: 4346 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4329 | Local: :::3722 | Remote:  | Status: NONE
+PID: 4329 | Local: fe80:d::42a:5d65:62fe:cfad:60474 | Remote: fe80:d::14ae:69f0:6d79:4c38:49152 | Status: ESTABLISHED
+PID: 1238 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1076 | Local: 127.0.0.1:33060 | Remote:  | Status: LISTEN
+PID: 1076 | Local: 127.0.0.1:3306 | Remote:  | Status: LISTEN
+PID: 897 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 601 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: :::52563 | Remote:  | Status: NONE
+PID: 645 | Local: 0.0.0.0:7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: :::49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:49152 | Remote: fe80:d::14ae:69f0:6d79:4c38:50143 | Status: ESTABLISHED
+PID: 584 | Local: :::3722 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:58088 | Remote: fe80:d::182f:2eee:8bf9:f82b:49153 | Status: ESTABLISHED
+PID: 560 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 476 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 356 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 456 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 456 | Local: :::5353 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: :::0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 318 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 350 | Local: 192.168.3.40:60372 | Remote: 17.57.146.24:5223 | Status: ESTABLISHED
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+
+=== Snapshot at 2025-08-07 18:46:29 ===
+PID: 15948 | Local: 192.168.3.40:62513 | Remote: 91.200.2.15:22 | Status: SYN_SENT
+PID: 15469 | Local: 192.168.3.40:62444 | Remote: 104.208.16.95:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62448 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62453 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62454 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15101 | Local: 0.0.0.0:59737 | Remote:  | Status: NONE
+PID: 15098 | Local: 0.0.0.0:60105 | Remote:  | Status: NONE
+PID: 15094 | Local: :::56894 | Remote:  | Status: NONE
+PID: 15053 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 14362 | Local: 0.0.0.0:7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: 192.168.3.40:60796 | Remote: 208.115.231.110:443 | Status: ESTABLISHED
+PID: 14362 | Local: 192.168.3.40:60803 | Remote: 162.19.234.38:443 | Status: ESTABLISHED
+PID: 14362 | Local: 0.0.0.0:60803 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::60803 | Remote:  | Status: LISTEN
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55771 | Remote: 142.250.147.188:5228 | Status: ESTABLISHED
+PID: 4354 | Local: 192.168.3.40:54216 | Remote: 142.250.203.131:443 | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55038 | Remote: 45.91.130.28:9008 | Status: ESTABLISHED
+PID: 4346 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4329 | Local: :::3722 | Remote:  | Status: NONE
+PID: 4329 | Local: fe80:d::42a:5d65:62fe:cfad:60474 | Remote: fe80:d::14ae:69f0:6d79:4c38:49152 | Status: ESTABLISHED
+PID: 1238 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1076 | Local: 127.0.0.1:33060 | Remote:  | Status: LISTEN
+PID: 1076 | Local: 127.0.0.1:3306 | Remote:  | Status: LISTEN
+PID: 897 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 601 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: :::52563 | Remote:  | Status: NONE
+PID: 645 | Local: 0.0.0.0:7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: :::49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:49152 | Remote: fe80:d::14ae:69f0:6d79:4c38:50143 | Status: ESTABLISHED
+PID: 584 | Local: :::3722 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:58088 | Remote: fe80:d::182f:2eee:8bf9:f82b:49153 | Status: ESTABLISHED
+PID: 560 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 476 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 356 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 456 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 456 | Local: :::5353 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: :::0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 318 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 350 | Local: 192.168.3.40:60372 | Remote: 17.57.146.24:5223 | Status: ESTABLISHED
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+
+=== Snapshot at 2025-08-07 18:46:34 ===
+PID: 15948 | Local: 192.168.3.40:62513 | Remote: 91.200.2.15:22 | Status: SYN_SENT
+PID: 15469 | Local: 192.168.3.40:62444 | Remote: 104.208.16.95:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62448 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62453 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62454 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15101 | Local: 0.0.0.0:59737 | Remote:  | Status: NONE
+PID: 15098 | Local: 0.0.0.0:60105 | Remote:  | Status: NONE
+PID: 15094 | Local: :::56894 | Remote:  | Status: NONE
+PID: 15053 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 14362 | Local: 0.0.0.0:7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: 192.168.3.40:60796 | Remote: 208.115.231.110:443 | Status: ESTABLISHED
+PID: 14362 | Local: 192.168.3.40:60803 | Remote: 162.19.234.38:443 | Status: ESTABLISHED
+PID: 14362 | Local: 0.0.0.0:60803 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::60803 | Remote:  | Status: LISTEN
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55771 | Remote: 142.250.147.188:5228 | Status: ESTABLISHED
+PID: 4354 | Local: 192.168.3.40:54216 | Remote: 142.250.203.131:443 | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55038 | Remote: 45.91.130.28:9008 | Status: ESTABLISHED
+PID: 4346 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4329 | Local: :::3722 | Remote:  | Status: NONE
+PID: 4329 | Local: fe80:d::42a:5d65:62fe:cfad:60474 | Remote: fe80:d::14ae:69f0:6d79:4c38:49152 | Status: ESTABLISHED
+PID: 1238 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1076 | Local: 127.0.0.1:33060 | Remote:  | Status: LISTEN
+PID: 1076 | Local: 127.0.0.1:3306 | Remote:  | Status: LISTEN
+PID: 897 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 601 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: :::52563 | Remote:  | Status: NONE
+PID: 645 | Local: 0.0.0.0:7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: :::49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:49152 | Remote: fe80:d::14ae:69f0:6d79:4c38:50143 | Status: ESTABLISHED
+PID: 584 | Local: :::3722 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:58088 | Remote: fe80:d::182f:2eee:8bf9:f82b:49153 | Status: ESTABLISHED
+PID: 560 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 476 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 356 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 356 | Local: 192.168.3.40:62515 | Remote: 17.252.196.22:443 | Status: ESTABLISHED
+PID: 456 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 456 | Local: :::5353 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: :::0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 318 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 350 | Local: 192.168.3.40:60372 | Remote: 17.57.146.24:5223 | Status: ESTABLISHED
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+
+=== Snapshot at 2025-08-07 18:46:39 ===
+PID: 15948 | Local: 192.168.3.40:62513 | Remote: 91.200.2.15:22 | Status: SYN_SENT
+PID: 15469 | Local: 192.168.3.40:62444 | Remote: 104.208.16.95:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62448 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62453 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62454 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15101 | Local: 0.0.0.0:59737 | Remote:  | Status: NONE
+PID: 15098 | Local: 0.0.0.0:60105 | Remote:  | Status: NONE
+PID: 15094 | Local: :::56894 | Remote:  | Status: NONE
+PID: 15053 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 14362 | Local: 0.0.0.0:7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: 192.168.3.40:60796 | Remote: 208.115.231.110:443 | Status: ESTABLISHED
+PID: 14362 | Local: 192.168.3.40:60803 | Remote: 162.19.234.38:443 | Status: ESTABLISHED
+PID: 14362 | Local: 0.0.0.0:60803 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::60803 | Remote:  | Status: LISTEN
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55771 | Remote: 142.250.147.188:5228 | Status: ESTABLISHED
+PID: 4354 | Local: 192.168.3.40:54216 | Remote: 142.250.203.131:443 | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55038 | Remote: 45.91.130.28:9008 | Status: ESTABLISHED
+PID: 4346 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4329 | Local: :::3722 | Remote:  | Status: NONE
+PID: 4329 | Local: fe80:d::42a:5d65:62fe:cfad:60474 | Remote: fe80:d::14ae:69f0:6d79:4c38:49152 | Status: ESTABLISHED
+PID: 1238 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1076 | Local: 127.0.0.1:33060 | Remote:  | Status: LISTEN
+PID: 1076 | Local: 127.0.0.1:3306 | Remote:  | Status: LISTEN
+PID: 897 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 601 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: :::52563 | Remote:  | Status: NONE
+PID: 645 | Local: 0.0.0.0:7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: :::49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:49152 | Remote: fe80:d::14ae:69f0:6d79:4c38:50143 | Status: ESTABLISHED
+PID: 584 | Local: :::3722 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:58088 | Remote: fe80:d::182f:2eee:8bf9:f82b:49153 | Status: ESTABLISHED
+PID: 560 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 476 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 356 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 456 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 456 | Local: :::5353 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: :::0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 318 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 350 | Local: 192.168.3.40:60372 | Remote: 17.57.146.24:5223 | Status: ESTABLISHED
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+
+=== Snapshot at 2025-08-07 18:46:44 ===
+PID: 15948 | Local: 192.168.3.40:62513 | Remote: 91.200.2.15:22 | Status: SYN_SENT
+PID: 15469 | Local: 192.168.3.40:62444 | Remote: 104.208.16.95:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62448 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62453 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62454 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15101 | Local: 0.0.0.0:59737 | Remote:  | Status: NONE
+PID: 15098 | Local: 0.0.0.0:60105 | Remote:  | Status: NONE
+PID: 15094 | Local: :::56894 | Remote:  | Status: NONE
+PID: 15053 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 14362 | Local: 0.0.0.0:7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: 192.168.3.40:60796 | Remote: 208.115.231.110:443 | Status: ESTABLISHED
+PID: 14362 | Local: 192.168.3.40:60803 | Remote: 162.19.234.38:443 | Status: ESTABLISHED
+PID: 14362 | Local: 0.0.0.0:60803 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::60803 | Remote:  | Status: LISTEN
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55771 | Remote: 142.250.147.188:5228 | Status: ESTABLISHED
+PID: 4354 | Local: 192.168.3.40:54216 | Remote: 142.250.203.131:443 | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55038 | Remote: 45.91.130.28:9008 | Status: ESTABLISHED
+PID: 4346 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4329 | Local: :::3722 | Remote:  | Status: NONE
+PID: 4329 | Local: fe80:d::42a:5d65:62fe:cfad:60474 | Remote: fe80:d::14ae:69f0:6d79:4c38:49152 | Status: ESTABLISHED
+PID: 1238 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1076 | Local: 127.0.0.1:33060 | Remote:  | Status: LISTEN
+PID: 1076 | Local: 127.0.0.1:3306 | Remote:  | Status: LISTEN
+PID: 897 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 601 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: :::52563 | Remote:  | Status: NONE
+PID: 645 | Local: 0.0.0.0:7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: :::49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:49152 | Remote: fe80:d::14ae:69f0:6d79:4c38:50143 | Status: ESTABLISHED
+PID: 584 | Local: :::3722 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:58088 | Remote: fe80:d::182f:2eee:8bf9:f82b:49153 | Status: ESTABLISHED
+PID: 560 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 476 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 356 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 456 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 456 | Local: :::5353 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: :::0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 318 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 350 | Local: 192.168.3.40:60372 | Remote: 17.57.146.24:5223 | Status: ESTABLISHED
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+
+=== Snapshot at 2025-08-07 18:46:49 ===
+PID: 15948 | Local: 192.168.3.40:62513 | Remote: 91.200.2.15:22 | Status: SYN_SENT
+PID: 15469 | Local: 192.168.3.40:62444 | Remote: 104.208.16.95:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62448 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62453 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62454 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15101 | Local: 0.0.0.0:59737 | Remote:  | Status: NONE
+PID: 15098 | Local: 0.0.0.0:60105 | Remote:  | Status: NONE
+PID: 15094 | Local: :::56894 | Remote:  | Status: NONE
+PID: 15053 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 14362 | Local: 0.0.0.0:7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: 192.168.3.40:60796 | Remote: 208.115.231.110:443 | Status: ESTABLISHED
+PID: 14362 | Local: 192.168.3.40:60803 | Remote: 162.19.234.38:443 | Status: ESTABLISHED
+PID: 14362 | Local: 0.0.0.0:60803 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::60803 | Remote:  | Status: LISTEN
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55771 | Remote: 142.250.147.188:5228 | Status: ESTABLISHED
+PID: 4354 | Local: 192.168.3.40:54216 | Remote: 142.250.203.131:443 | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55038 | Remote: 45.91.130.28:9008 | Status: ESTABLISHED
+PID: 4346 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4329 | Local: :::3722 | Remote:  | Status: NONE
+PID: 4329 | Local: fe80:d::42a:5d65:62fe:cfad:60474 | Remote: fe80:d::14ae:69f0:6d79:4c38:49152 | Status: ESTABLISHED
+PID: 1238 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1076 | Local: 127.0.0.1:33060 | Remote:  | Status: LISTEN
+PID: 1076 | Local: 127.0.0.1:3306 | Remote:  | Status: LISTEN
+PID: 897 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 601 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: :::52563 | Remote:  | Status: NONE
+PID: 645 | Local: 0.0.0.0:7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: :::49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:49152 | Remote: fe80:d::14ae:69f0:6d79:4c38:50143 | Status: ESTABLISHED
+PID: 584 | Local: :::3722 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:58088 | Remote: fe80:d::182f:2eee:8bf9:f82b:49153 | Status: ESTABLISHED
+PID: 560 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 476 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 356 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 456 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 456 | Local: :::5353 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: :::0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 318 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 350 | Local: 192.168.3.40:60372 | Remote: 17.57.146.24:5223 | Status: ESTABLISHED
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+
+=== Snapshot at 2025-08-07 18:46:54 ===
+PID: 15948 | Local: 192.168.3.40:62513 | Remote: 91.200.2.15:22 | Status: SYN_SENT
+PID: 15469 | Local: 192.168.3.40:62444 | Remote: 104.208.16.95:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62448 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62453 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15469 | Local: 192.168.3.40:62454 | Remote: 178.18.231.200:443 | Status: ESTABLISHED
+PID: 15101 | Local: 0.0.0.0:59737 | Remote:  | Status: NONE
+PID: 15098 | Local: 0.0.0.0:60105 | Remote:  | Status: NONE
+PID: 15094 | Local: :::56894 | Remote:  | Status: NONE
+PID: 15053 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 15049 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 14362 | Local: 0.0.0.0:7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::7070 | Remote:  | Status: LISTEN
+PID: 14362 | Local: 192.168.3.40:60796 | Remote: 208.115.231.110:443 | Status: ESTABLISHED
+PID: 14362 | Local: 192.168.3.40:60803 | Remote: 162.19.234.38:443 | Status: ESTABLISHED
+PID: 14362 | Local: 0.0.0.0:60803 | Remote:  | Status: LISTEN
+PID: 14362 | Local: :::60803 | Remote:  | Status: LISTEN
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 13503 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55771 | Remote: 142.250.147.188:5228 | Status: ESTABLISHED
+PID: 4354 | Local: 192.168.3.40:54216 | Remote: 142.250.203.131:443 | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: :::5353 | Remote:  | Status: NONE
+PID: 4354 | Local: 192.168.3.40:55038 | Remote: 45.91.130.28:9008 | Status: ESTABLISHED
+PID: 4346 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 4329 | Local: :::3722 | Remote:  | Status: NONE
+PID: 4329 | Local: fe80:d::42a:5d65:62fe:cfad:60474 | Remote: fe80:d::14ae:69f0:6d79:4c38:49152 | Status: ESTABLISHED
+PID: 1238 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
+PID: 1220 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1076 | Local: 127.0.0.1:33060 | Remote:  | Status: LISTEN
+PID: 1076 | Local: 127.0.0.1:3306 | Remote:  | Status: LISTEN
+PID: 897 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 601 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 672 | Local: :::52563 | Remote:  | Status: NONE
+PID: 645 | Local: 0.0.0.0:7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::7000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: :::5000 | Remote:  | Status: LISTEN
+PID: 645 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 603 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: :::49152 | Remote:  | Status: LISTEN
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:49152 | Remote: fe80:d::14ae:69f0:6d79:4c38:50143 | Status: ESTABLISHED
+PID: 584 | Local: :::3722 | Remote:  | Status: NONE
+PID: 584 | Local: fe80:d::42a:5d65:62fe:cfad:58088 | Remote: fe80:d::182f:2eee:8bf9:f82b:49153 | Status: ESTABLISHED
+PID: 560 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 518 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 476 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 356 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 456 | Local: 0.0.0.0:5353 | Remote:  | Status: NONE
+PID: 456 | Local: :::5353 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: :::0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 386 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 318 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 370 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 350 | Local: 192.168.3.40:60372 | Remote: 17.57.146.24:5223 | Status: ESTABLISHED
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 321 | Local: 0.0.0.0:0 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:138 | Remote:  | Status: NONE
+PID: 1 | Local: 0.0.0.0:137 | Remote:  | Status: NONE
