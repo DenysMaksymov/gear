@@ -3,11 +3,7 @@ import matplotlib.pyplot as plt     # Перед запуском скрипта
 import sys                          # $ pip3 install ezdxf matplotlib numpy
 import numpy as np                  #
 
-""" Скрипт расчета и построения профиля волнового редуктора с промежуточными телами качения (ВПТК)
-Автор: Артём TrashRobotics 
-Канал: https://www.youtube.com/@trashrobotics
-Бусти: https://boosty.to/trashrobotics
-Git: https://codeberg.org/TrashRobotics
+""" 
 
 В общем, вводите основные данные (передаточое число, диаметр шариков, радиус профиля жесткого колеса) для редуктора, 
 который вам нужен и скрипт автоматически посчитает все параметры и построит: 
